@@ -3,7 +3,7 @@ arsene@github:~$ whoami
 Arsène Chalus — Student (3rd year)
 
 arsene@github:~$ cat ~/.bio
-Infosec enthusiast, practicing cybersecurity for ~7 years.
+Infosec enthusiast, practicing cybersecurity since ~7 years.
 
 Active on TryHackMe & Hack The Box.
 Focused on web exploitation, network security, digital forensics,
